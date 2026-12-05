@@ -1,22 +1,22 @@
 [
   {
-    "datetime": 1796461961,
+    "datetime": 1796476495,
     "files": [
       {
-        "filename": "uwuaosp-ktm-1796461961-signed-ota.zip",
-        "size": 3898993367,
-        "sha256": "13a695b9a4c8bf30481f9ad8fd5e126ca0e9b0836e7228bf6b3cfa86f231b710",
+        "filename": "uwuaosp-ktm-1796476495-signed-ota.zip",
+        "size": 3899033516,
+        "sha256": "ec80787052f8d06a3fc0b39f71ba961d333fa304f1220a9a7fb303577df79435",
         "os_patch_level": "2026-10-01",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:4705:238889,payload.bin:4705:3898985609,payload_properties.txt:3898990372:156,apex_info.pb:2179:1542,care_map.pb:3768:890,metadata:69:676,metadata.pb:813:1318",
+        "ota_property_files": "payload_metadata.bin:4705:238891,payload.bin:4705:3899025758,payload_properties.txt:3899030521:156,apex_info.pb:2179:1542,care_map.pb:3768:890,metadata:69:676,metadata.pb:813:1318",
         "parts": [
           {
-            "url": "https://github.com/s81830531-design/uwuaosp-for-ace6-ktm-OTA/releases/download/ktm-1796461961/uwuaosp-ktm-1796461961-signed-ota.zip.part01",
-            "size": 1949496684
+            "url": "https://github.com/s81830531-design/uwuaosp-for-ace6-ktm-OTA/releases/download/ktm-1796476495/uwuaosp-ktm-1796476495-signed-ota.zip.part01",
+            "size": 1949516758
           },
           {
-            "url": "https://github.com/s81830531-design/uwuaosp-for-ace6-ktm-OTA/releases/download/ktm-1796461961/uwuaosp-ktm-1796461961-signed-ota.zip.part02",
-            "size": 1949496683
+            "url": "https://github.com/s81830531-design/uwuaosp-for-ace6-ktm-OTA/releases/download/ktm-1796476495/uwuaosp-ktm-1796476495-signed-ota.zip.part02",
+            "size": 1949516758
           }
         ]
       }
