@@ -1,29 +1,29 @@
 [
   {
-    "datetime": 1797750856,
+    "datetime": 1798312652,
     "files": [
       {
-        "filename": "uwuaosp-ktm-1797750856-signed-ota.zip",
-        "size": 3902633355,
-        "sha256": "ba17ff4f95d236c9df599fbc71031056cc0b9b97062f2eccd10cbe5e860e6d85",
-        "os_patch_level": "2026-10-01",
+        "filename": "uwuaosp-ktm-1798312652-signed-ota.zip",
+        "size": 3636839837,
+        "sha256": "6740bff5b0df5f040813740d22428649f4c95423a5eaecadb008d090dfc1a0e1",
+        "os_patch_level": "2026-12-01",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:4705:239115,payload.bin:4705:3902625597,payload_properties.txt:3902630360:156,apex_info.pb:2179:1542,care_map.pb:3768:890,metadata:69:676,metadata.pb:813:1318",
+        "ota_property_files": "payload_metadata.bin:4705:222645,payload.bin:4705:3636832079,payload_properties.txt:3636836842:156,apex_info.pb:2179:1542,care_map.pb:3768:890,metadata:69:676,metadata.pb:813:1318",
         "parts": [
           {
-            "url": "https://github.com/s81830531-design/uwuaosp-for-ace6-ktm-OTA/releases/download/ktm-1797750856/uwuaosp-ktm-1797750856-signed-ota.zip.part01",
-            "size": 1951316678,
-            "sha256": "f154118f7148a172737e4d35614ea368214dca24e54515a7ff6ad4a93620e0e3"
+            "url": "https://github.com/s81830531-design/uwuaosp-for-ace6-ktm-OTA/releases/download/ktm-1798312652/uwuaosp-ktm-1798312652-signed-ota.zip.part01",
+            "size": 1818419919,
+            "sha256": "180db95d3d486376a02c89c3d289b64d206594e1649f0375a57e3b923f3bc66a"
           },
           {
-            "url": "https://github.com/s81830531-design/uwuaosp-for-ace6-ktm-OTA/releases/download/ktm-1797750856/uwuaosp-ktm-1797750856-signed-ota.zip.part02",
-            "size": 1951316677,
-            "sha256": "5f8a9639294add9098bd1493dd61b4d2b82fd81e5dbb7108f4cca7ac861f8b75"
+            "url": "https://github.com/s81830531-design/uwuaosp-for-ace6-ktm-OTA/releases/download/ktm-1798312652/uwuaosp-ktm-1798312652-signed-ota.zip.part02",
+            "size": 1818419918,
+            "sha256": "a27cdc71829b169058f802c81e7ed3a4649c59616bf413f5d69a988aa20ca5df"
           }
         ]
       }
     ],
     "type": "UNOFFICIAL",
-    "version": "17.0.184"
+    "version": "17.0.203"
   }
 ]
